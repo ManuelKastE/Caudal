@@ -4,6 +4,8 @@ Juego incremental minimalista en 3D, en el navegador. Construyes una represa, mu
 
 ## Modos
 
+Se eligen en el menú de inicio. Con `Esc` o el botón **Menú** vuelves a él, y las dos partidas quedan guardadas.
+
 - **Tranquilo:** mejoras la represa a tu ritmo. Sigue generando energía con el juego cerrado, hasta 8 horas.
 - **Crecida:** el río crece solo. Si el agua rebalsa el muro por 10 segundos, se rompe y pierdes.
 
